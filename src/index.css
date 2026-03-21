@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #fff;
+  background-color: #0a0a0d;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Manrope', system-ui, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 20% 12%, rgba(255,255,255,0.05), transparent 30%),
+    radial-gradient(circle at 80% 0%, rgba(245,200,66,0.08), transparent 25%),
+    linear-gradient(135deg, rgba(255,255,255,0.03), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1544145945-f90425340c7b?auto=format&fit=crop&w=2000&q=80');
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+::selection {
+  background: #f5c842;
+  color: #0a0a0d;
+}
+
+.backdrop-glass {
+  background: rgba(15, 15, 18, 0.7);
+  backdrop-filter: blur(14px);
+}
+
+.card-sheen {
+  background: linear-gradient(145deg, rgba(255,255,255,0.06), rgba(255,255,255,0.01));
+}
+
+.noise {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://www.transparenttextures.com/patterns/black-paper.png');
+  mix-blend-mode: soft-light;
+  opacity: 0.35;
+  pointer-events: none;
+}
